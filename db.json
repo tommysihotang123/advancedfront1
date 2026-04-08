@@ -1,0 +1,88 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "Don't Look Up",
+      "type": "Movie",
+      "overview": "Dua astronom rendahan melakukan tur media raksasa untuk memperingatkan umat manusia tentang komet yang mendekat yang akan menghancurkan planet Bumi.",
+      "genres": ["Comedy", "Drama", "Sci-Fi"],
+      "director": "Adam McKay",
+      "releaseYear": 2021,
+      "rating": 7.2,
+      "coverUrl": "https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60HrBa.jpg",
+      "isTopRated": false,
+      "isNewRelease": true,
+      "isTrending": true
+    },
+    {
+      "id": 2,
+      "title": "Stranger Things",
+      "type": "Series",
+      "overview": "Ketika seorang anak laki-laki menghilang, sebuah kota kecil mengungkap misteri yang melibatkan eksperimen rahasia...",
+      "genres": ["Sci-Fi", "Horror", "Drama"],
+      "director": "The Duffer Brothers",
+      "releaseYear": 2016,
+      "rating": 8.7,
+      "coverUrl": "https://image.tmdb.org/t/p/w500/x2LSRK2Cm7MZhjluni1msVJ3wDF.jpg",
+      "isTopRated": true,
+      "isNewRelease": false,
+      "isTrending": false
+    },
+    {
+      "id": 3,
+      "title": "The Batman",
+      "type": "Movie",
+      "overview": "Ketika The Riddler, seorang pembunuh berantai yang sadis, mulai menyasar tokoh-tokoh politik penting di Gotham, Batman dipaksa untuk menyelidiki korupsi kota tersebut.",
+      "genres": ["Action", "Crime", "Drama"],
+      "director": "Matt Reeves",
+      "releaseYear": 2022,
+      "rating": 7.8,
+      "coverUrl": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "isTopRated": false,
+      "isNewRelease": true,
+      "isTrending": true
+    },
+    {
+      "id": 4,
+      "title": "Squid Game",
+      "type": "Series",
+      "overview": "Ratusan pemain yang kekurangan uang menerima undangan aneh untuk bersaing dalam permainan anak-anak dengan hadiah yang menggiurkan, namun berisiko mematikan.",
+      "genres": ["Action", "Drama", "Mystery"],
+      "director": "Hwang Dong-hyuk",
+      "releaseYear": 2021,
+      "rating": 8.0,
+      "coverUrl": "https://image.tmdb.org/t/p/w500/dDlEmu3EZ0Pgg93K2SVNLCjCSvE.jpg",
+      "isTopRated": true,
+      "isNewRelease": false,
+      "isTrending": true
+    },
+    {
+      "id": 5,
+      "title": "Inception",
+      "type": "Movie",
+      "overview": "Seorang pencuri yang mencuri rahasia perusahaan melalui penggunaan teknologi berbagi mimpi diberikan tugas kebalikan dari penanaman ide...",
+      "genres": ["Action", "Sci-Fi", "Thriller"],
+      "director": "Christopher Nolan",
+      "releaseYear": 2010,
+      "rating": 8.8,
+      "coverUrl": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+      "isTopRated": true,
+      "isNewRelease": false,
+      "isTrending": false
+    },
+    {
+      "id": 6,
+      "title": "Interstellar",
+      "type": "Movie",
+      "overview": "Sekelompok penjelajah melakukan perjalanan melalui lubang cacing di luar angkasa dalam upaya untuk memastikan kelangsungan hidup umat manusia.",
+      "genres": ["Adventure", "Drama", "Sci-Fi"],
+      "director": "Christopher Nolan",
+      "releaseYear": 2014,
+      "rating": 8.6,
+      "coverUrl": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "isTopRated": true,
+      "isNewRelease": true,
+      "isTrending": true
+    }
+  ]
+}
